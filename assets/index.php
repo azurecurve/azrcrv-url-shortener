@@ -1,2 +1,1 @@
-<?php
-// Whereof one cannot speak, thereof one must be silent.
+<?php // Silence is golden.

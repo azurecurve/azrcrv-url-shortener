@@ -1,0 +1,269 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: URL Shortener\n"
+"POT-Creation-Date: 2026-12-29 12:30+0000\n"
+"PO-Revision-Date: 2019-02-24 16:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: translate@azurecurve.co.uk\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.0.1\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e\n"
+"X-Poedit-SearchPath-0: azrcrv-url-shortener.php\n"
+
+#: includes/tab-other-plugins.php:39
+msgid "%1$s was one of the first plugin developers to start developing for ClassicPress; all plugins are available from %2$s and are integrated with the %3$s plugin for fully integrated, no hassle, updates."
+msgstr ""
+
+#: includes/plugin-functionality.php:316
+msgid "Add New"
+msgstr ""
+
+#: includes/plugin-functionality.php:317
+msgid "Add New Short URL"
+msgstr ""
+
+#: includes/tab-settings.php:136
+msgid "Admin Options"
+msgstr ""
+
+#: includes/plugin-functionality.php:135
+msgid "Available after publication when a short domain is configured."
+msgstr ""
+
+#: includes/tab-settings.php:29
+msgid "Character Set"
+msgstr ""
+
+#: includes/tab-settings.php:130
+msgid "Choose Forwarded domain when the short hostname redirects to the main site, preserving the path. Choose Direct domain when ClassicPress receives the original short hostname."
+msgstr ""
+
+#: includes/tab-instructions.php:61
+msgid "Configure a separate hostname using Forwarded domain or Direct domain as appropriate. In the Short URL admin menu, add an entry with the destination HTTP or HTTPS URL as its title and publish it."
+msgstr ""
+
+#: includes/tab-settings.php:149
+msgid "Core"
+msgstr ""
+
+#: includes/tab-instructions.php:55
+msgid "Custom Post Type"
+msgstr ""
+
+#: includes/plugin-functionality.php:137
+msgid "Custom Short URL"
+msgstr ""
+
+#: includes/plugin-functionality.php:164
+msgid "Custom short URL was not saved. It may be invalid, already in use, or temporarily unavailable."
+msgstr ""
+
+#: includes/tab-settings.php:150
+msgid "Default"
+msgstr ""
+
+#: includes/tab-settings.php:128
+msgid "Direct domain"
+msgstr ""
+
+#: includes/tab-settings.php:114
+msgid "Domain"
+msgstr ""
+
+#: includes/tab-settings.php:119
+msgid "Domain used for short URL redirects (e.g. example.co.uk). Must differ from the site URL."
+msgstr ""
+
+#: includes/plugin-functionality.php:318
+msgid "Edit"
+msgstr ""
+
+#: includes/plugin-functionality.php:319
+msgid "Edit Short URL"
+msgstr ""
+
+#: includes/tab-settings.php:127
+msgid "Forwarded domain (default)"
+msgstr ""
+
+#: includes/tab-settings.php:148
+msgid "High"
+msgstr ""
+
+#: includes/tab-settings.php:43
+msgid "Include lowercase letters (a-z) when generating short URLs."
+msgstr ""
+
+#: includes/tab-settings.php:75
+msgid "Include numbers (0-9) when generating short URLs."
+msgstr ""
+
+#: includes/tab-settings.php:59
+msgid "Include uppercase letters (A-Z) when generating short URLs."
+msgstr ""
+
+#: includes/tab-instructions.php:14
+msgid "Instructions"
+msgstr ""
+
+#: includes/tab-settings.php:90
+msgid "Length"
+msgstr ""
+
+#: includes/tab-settings.php:95
+msgid "Length of the generated short URL code (1–64)."
+msgstr ""
+
+#: includes/tab-settings.php:151
+msgid "Low"
+msgstr ""
+
+#: includes/plugin-functionality.php:320
+msgid "New Short URL"
+msgstr ""
+
+#: includes/plugin-functionality.php:324
+msgid "No Short URLs found"
+msgstr ""
+
+#: includes/plugin-functionality.php:325
+msgid "No Short URLs found in Trash"
+msgstr ""
+
+#: includes/tab-instructions.php:49
+msgid "Note:"
+msgstr ""
+
+#: includes/tab-other-plugins.php:32
+msgid "Other Plugins"
+msgstr ""
+
+#: includes/tab-other-plugins.php:42
+msgid "Other plugins available from %s, which you are not using, are:"
+msgstr ""
+
+#: includes/tab-instructions.php:33
+msgid "PHP Function Usage"
+msgstr ""
+
+#: includes/plugin-functionality.php:326
+msgid "Parent Short URL"
+msgstr ""
+
+#: includes/tab-settings.php:153
+msgid "Position of the Short URL metabox in the post editor sidebar."
+msgstr ""
+
+#: includes/tab-settings.php:102
+msgid "Protocol"
+msgstr ""
+
+#: includes/tab-settings.php:107
+msgid "Protocol used for redirects (http or https)."
+msgstr ""
+
+#: includes/tabs-output.php:84
+msgid "Save Settings"
+msgstr ""
+
+#: includes/plugin-functionality.php:323
+msgid "Search Short URLs"
+msgstr ""
+
+#: includes/functions-menu.php:21 includes/functions-menu.php:37 includes/tab-settings.php:15
+msgid "Settings"
+msgstr ""
+
+#: includes/functions-settings.php:91
+msgid "Settings have been saved."
+msgstr ""
+
+#: includes/functions-settings.php:87
+msgid "Settings were not saved. Check the domain, protocol, redirect mode, length, character set and sidebar priority."
+msgstr ""
+
+#: includes/plugin-functionality.php:110 includes/plugin-functionality.php:314 includes/plugin-functionality.php:315
+msgid "Short URL"
+msgstr ""
+
+#: includes/tab-settings.php:124
+msgid "Short URL handling"
+msgstr ""
+
+#: includes/tab-instructions.php:20
+msgid "Shortcode Usage"
+msgstr ""
+
+#: includes/tab-settings.php:143
+msgid "Sidebar Priority"
+msgstr ""
+
+#: includes/tabs-output.php:93
+msgid "Support %s"
+msgstr ""
+
+#: includes/tab-instructions.php:48
+msgid "The function accepts an optional post ID parameter. If omitted, the current post is used."
+msgstr ""
+
+#: includes/tab-instructions.php:49
+msgid "The legacy function azc_urls_get_custom_shortlink() is still available for backward compatibility but is deprecated. Please update theme files to use azrcrv_urls_get_custom_shortlink() instead."
+msgstr ""
+
+#: includes/plugin-functionality.php:133
+msgid "This post's short url is"
+msgstr ""
+
+#: includes/tab-instructions.php:39
+msgid "To output the short URL from a theme template file, use the following function:"
+msgstr ""
+
+#: includes/tab-settings.php:83
+msgid "URL Configuration"
+msgstr ""
+
+#: includes/tab-settings.php:22
+msgid "URL Shortener automatically generates a short URL for every post and page on your site."
+msgstr ""
+
+#: includes/tab-settings.php:36
+msgid "Use Lowercase Characters"
+msgstr ""
+
+#: includes/tab-settings.php:68
+msgid "Use Numeric Characters"
+msgstr ""
+
+#: includes/tab-settings.php:52
+msgid "Use Uppercase Characters"
+msgstr ""
+
+#: includes/tab-instructions.php:26
+msgid "Use the following shortcode to output the short URL for the current post anywhere in your content:"
+msgstr ""
+
+#: includes/plugin-functionality.php:321
+msgid "View"
+msgstr ""
+
+#: includes/plugin-functionality.php:322
+msgid "View Short URL"
+msgstr ""
+
+#: includes/tabs-output.php:103
+msgid "You can help support the development of our free plugins by donating a small amount of money."
+msgstr ""
+
+#: includes/functions-settings.php:119
+msgid "You do not have permissions to perform this action"
+msgstr ""
+
+#: includes/functions-settings.php:69
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""

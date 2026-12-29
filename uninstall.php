@@ -1,41 +1,55 @@
 <?php
-// Check that code was called from ClassicPress with uninstallation constant declared
-if (! defined('WP_UNINSTALL_PLUGIN')){
+/**
+ * Uninstall URL Shortener plugin.
+ *
+ * Removes all plugin data from the database on uninstall.
+ */
+
+// Check that code was called from ClassicPress with uninstallation constant declared.
+if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	exit;
 }
 
-// Options to remove
-$options = array(
-    'azrcrv-urls'
-);
+/**
+ * Delete options, post meta and any legacy site-specific clicks table.
+ */
+function azrcrv_urls_uninstall_single_site() {
+	global $wpdb;
 
-// Remove from single site
-if (! is_multisite()){
+	// Remove plugin options.
+	delete_option( 'azrcrv-urls' );
 
-    foreach ($options as $option){
-        delete_option($option);
-    }
-	
+	// Remove all ShortURL and CustomShortURL post meta.
+	$wpdb->delete( $wpdb->postmeta, array( 'meta_key' => '_ShortURL' ), array( '%s' ) );
+	$wpdb->delete( $wpdb->postmeta, array( 'meta_key' => '_CustomShortURL' ), array( '%s' ) );
+
+	// Drop any legacy site-specific clicks tracking table.
+	$table_name = $wpdb->prefix . 'azrcrv_urls_clicks';
+	$wpdb->query( "DROP TABLE IF EXISTS `{$table_name}`" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
 }
-// Remove from multi site
-else {
-    global $wpdb;
 
-    $blog_ids = $wpdb->get_col("SELECT blog_id FROM $wpdb->blogs");
-    $original_blog_id = get_current_blog_id();
+// Remove from single site.
+if ( ! is_multisite() ) {
 
-    foreach ($blog_ids as $blog_id){
-        switch_to_blog($blog_id);
+	azrcrv_urls_uninstall_single_site();
 
-        foreach ($options as $option){
-            delete_option($option);
-        }
-    }
+} else {
 
-    switch_to_blog($original_blog_id);
+	// Remove from every site in the network.
+	global $wpdb;
 
-	foreach ($options as $option){
-		delete_site_option($option);
+	$site_ids         = $wpdb->get_col( "SELECT blog_id FROM {$wpdb->blogs}" );
+
+	foreach ( $site_ids as $site_id ) {
+		switch_to_blog( $site_id );
+		azrcrv_urls_uninstall_single_site();
+		restore_current_blog();
 	}
+
+	// Older releases created a shared network-level clicks table.
+	$table_name = $wpdb->base_prefix . 'azrcrv_urls_clicks';
+	$wpdb->query( "DROP TABLE IF EXISTS `{$table_name}`" ); // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+
+	// Remove network-level option if present.
+	delete_site_option( 'azrcrv-urls' );
 }
-?>
