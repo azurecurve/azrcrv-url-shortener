@@ -54,7 +54,7 @@ This plugin is developed for ClassicPress, but will likely work on WordPress.
 * Fix: wp_redirect() replaced with wp_safe_redirect() in settings save handler to prevent open redirect vulnerability.
 * Fix: short URL and custom short URL values in the sidebar metabox were output unescaped; both are now passed through esc_attr().
 * Fix: short URL link in the sidebar metabox was output unescaped; href and display text are now passed through esc_url() and esc_html() respectively.
-* Fix: shortlink href in <head> output unescaped; now passed through esc_url().
+* Fix: escape the shortlink URL in the HTML head element using esc_url().
 * Fix: manual HTTP/HTTPS protocol detection replaced with is_ssl().
 * Fix: azrcrv_urls_load_css() and azrcrv_urls_load_jquery() were defined but never hooked; dead code removed and replaced with properly registered and enqueued styles and scripts, loaded only on the plugin settings page.
 * Update: plugin refactored into azurecurve\URLShortener namespace; all global function names removed.
